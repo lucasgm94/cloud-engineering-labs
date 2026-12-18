@@ -1,6 +1,6 @@
 # Cloud Engineering & Infrastructure Labs
 
-This repository serves as a dedicated space for exploring, building, and experimenting with cloud-native architectures, infrastructure as code (IaC), automation, and cloud security practices. 
+This repository serves as a dedicated space for exploring, building, and experimenting with cloud-native architectures, infrastructure as code (IaC), automation, and cloud security practices.
 
 ## 🎯 Purpose
 The goal of these labs is to bridge the gap between theoretical cloud concepts and hands-on implementation, fostering resilient, scalable, and secure environments. It documents my ongoing journey in mastering modern cloud infrastructure and DevOps practices.
@@ -14,7 +14,7 @@ The goal of these labs is to bridge the gap between theoretical cloud concepts a
 
 ## 📚 Structure
 Each lab or project folder includes:
-- **Architecture/Configuration Files:** Code snippets, IaC templates, or configurations used for the exercise.
+- **Architecture / Configuration Files:** Code snippets, IaC templates, or configurations used for the exercise.
 - **Documentation & Walkthroughs:** Step-by-step notes detailing the implementation process.
 - **Visual Evidence:** Screenshots and test results validating the execution.
 
@@ -24,5 +24,6 @@ All experiments and configurations are designed within controlled, safe, and iso
 ## 🧾 Disclaimer
 These labs are created solely for educational, training, and professional development purposes. They represent an ongoing portfolio of practical cloud engineering skills.
 
-👋 Author: Lucas G. (lucasgm94)  
-🔗 GitHub Profile
+---
+👋 **Author:** Lucas G. (`lucasgm94`)  
+🔗 **GitHub Profile:** [https://github.com/lucasgm94](https://github.com/lucasgm94)
