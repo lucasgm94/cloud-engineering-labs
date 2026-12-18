@@ -1,36 +1,19 @@
 # ☁️ AWS Projects Laboratory
 
-This directory contains a collection of practical laboratories focused on **Amazon Web Services (AWS)**. Each project is designed to demonstrate core cloud engineering concepts, from resource provisioning to automated CI/CD workflows.
+This directory contains a growing collection of hands-on laboratories focused on Amazon Web Services (AWS). Each sub-directory represents an independent project designed to demonstrate practical cloud engineering, automation, data, and security concepts.
 
----
-
-#### **Key Implementation Steps (Modules):**
-This laboratory is broken down into modular steps to ensure best practices:
-* **S3 Configuration:** Secure bucket creation for static hosting.
-* **Security & IAM:** Implementation of Bucket Policies (JSON) for controlled access.
-* **CI/CD Integration:** Connecting GitHub repositories with AWS Amplify.
-* **Automated Deployment:** Configuring build settings and deployment triggers.
-* **Networking & SSL:** Verifying HTTPS certificates and domain configuration.
-* **Resource Management:** Safe cleanup and deletion procedures for S3 resources.
-
----
-
-## 🛠️ Technical Focus & Services
-
-In this laboratory series, I work with the following AWS services and concepts:
-
-* **Hosting & Delivery:** AWS Amplify, Amazon S3.
-* **Security:** Identity and Access Management (IAM), Bucket Policies.
-* **DevOps:** GitHub Integration, Automated CI/CD Pipelines.
-* **Networking:** SSL/TLS Verification.
-
----
+## 🛠️ Technical Focus & Domains
+Across this series of labs, I explore and apply the following AWS domains and practices:
+- **Hosting & Delivery:** Static web hosting, object storage, and managed HTTPS (SSL/TLS).
+- **CI/CD & Automation:** GitHub integrations, automated deployment pipelines, and infrastructure workflows.
+- **Data Engineering:** Serverless data lakes, multi-tier storage architectures, and automated schema cataloging.
+- **Security & DevSecOps:** Least-privilege IAM & resource policies, encryption, Infrastructure as Code (IaC) scanning, and remediation cycles.
+- **FinOps & Hygiene:** Proper resource lifecycle management and post-lab cleanup procedures.
 
 ## 📖 How to Explore these Labs
-
-1.  **Follow the Numbering:** Projects and steps are numbered (01, 02, etc.) to follow a logical learning path.
-2.  **Check Screenshots:** Each module includes a `screenshots/` folder documenting the AWS Management Console configuration for visual reference.
-3.  **Review the Code:** Explore the JSON policies and configuration files provided in each sub-directory.
+1. **Follow the Numbering:** Each sub-directory is numbered sequentially (`01-...`, `02-...`, etc.) and acts as a standalone lab with its own `README.md`.
+2. **Check Screenshots:** Every lab includes a `screenshots/` folder documenting the AWS Management Console or CLI verification outputs for visual reference.
+3. **Review the Code & Policies:** Explore the Terraform files (`.tf`), JSON policies, configuration files, and audit reports provided inside each project folder.
 
 ---
-*Maintained by [lucasgm94](https://github.com/lucasgm94)*
+Maintained by **lucasgm94**
